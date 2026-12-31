@@ -17,9 +17,9 @@ public class Usuario {
     @Column(name = "id")
     private UUID user_id;
 
-    @Column(nullable = false)
+    @Column(nullable = false, length = 30)
     private String user;
 
-    @Column(nullable = false)
+    @Column(nullable = false, length = 64)
     private String pass;
 }

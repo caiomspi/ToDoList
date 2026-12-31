@@ -11,7 +11,7 @@ public class Lista {
     @Column
     private UUID id;
 
-    @Column
+    @Column(length = 150)
     private String descricao;
 
     @Column
